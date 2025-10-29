@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokédex Web</title>
+  <link rel="stylesheet" href="./style/style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Pokédex Web</h1>
+
+    
+    <div class="top-bar">
+      <div class="search-area">
+        <input type="text" id="searchInput" placeholder="Buscar Pokémon..." aria-label="Buscar Pokémon" />
+        <button id="searchButton" type="button">Buscar</button>
+      </div>
+
+      <div class="action-buttons">
+        <button id="clearSearchButton" type="button">Limpar</button>
+        <button id="favoritesButton" type="button">Mostrar Favoritos</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="pokedex" class="pokedex-container" aria-live="polite"></section>
+    <p id="message" class="message"></p>
+  </main>
+
+  <footer>
+    <button class="btn-anterior" type="button">Anterior</button>
+    <button class="btn-proximo" type="button">Próximo</button>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
